@@ -9,13 +9,17 @@ import Services from "./pages/Services"
 import Lawyers from "./pages/Lawyers"
 import Contact from "./pages/Contact"
 
-function App(){
+function App() {
 
-return(
+return (
 
 <BrowserRouter>
 
+<div className="app-container">
+
 <Navbar />
+
+<main className="main-content">
 
 <Routes>
 
@@ -25,9 +29,16 @@ return(
 <Route path="/lawyers" element={<Lawyers />} />
 <Route path="/contact" element={<Contact />} />
 
+{/* Future 404 Page */}
+<Route path="*" element={<h1>Page Not Found</h1>} />
+
 </Routes>
 
+</main>
+
 <Footer />
+
+</div>
 
 </BrowserRouter>
 

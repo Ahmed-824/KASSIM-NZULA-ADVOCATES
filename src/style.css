@@ -1,0 +1,197 @@
+body{
+    margin:0;
+    font-family:Arial;
+    background:white;
+    }
+    
+    /* NAVBAR */
+    
+    .navbar{
+    display:flex;
+    justify-content:space-between;
+    padding:20px 60px;
+    background:white;
+    border-bottom:3px solid orange;
+    }
+    
+    .logo{
+    font-size:22px;
+    font-weight:bold;
+    color:orange;
+    }
+    
+    .nav-links{
+    display:flex;
+    gap:25px;
+    list-style:none;
+    }
+    
+    .nav-links a{
+    text-decoration:none;
+    color:black;
+    font-weight:bold;
+    }
+    
+    .nav-links a:hover{
+    color:orange;
+    }
+    
+    /* HERO */
+    
+    .hero{
+    height:80vh;
+    background:url("https://images.unsplash.com/photo-1589829545856-d10d557cf95f");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    }
+    
+    .hero-content{
+    background:rgba(0,0,0,0.6);
+    color:white;
+    padding:50px;
+    text-align:center;
+    border-radius:10px;
+    }
+    
+    .hero h1{
+    font-size:45px;
+    }
+    
+    .hero button{
+    margin-top:20px;
+    padding:12px 20px;
+    background:orange;
+    color:white;
+    border:none;
+    border-radius:5px;
+    }
+    
+    /* SERVICES */
+    
+    .home-services{
+    padding:60px;
+    text-align:center;
+    }
+    
+    .service-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+    margin-top:40px;
+    }
+    
+    .service-card{
+    padding:30px;
+    background:white;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    border-radius:10px;
+    }
+    
+    .service-card h3{
+    color:orange;
+    }
+    
+    /* LAWYERS */
+    
+    .lawyer-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:40px;
+    padding:60px;
+    }
+    
+    .lawyer-card{
+    text-align:center;
+    padding:20px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    border-radius:10px;
+    }
+    
+    .lawyer-img{
+    width:120px;
+    height:120px;
+    background:#ddd;
+    border-radius:50%;
+    margin:auto;
+    }
+    
+    /* CONTACT */
+    
+    .contact-page{
+    padding:60px;
+    text-align:center;
+    }
+    
+    form{
+    max-width:500px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    }
+    
+    input,textarea{
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    }
+    
+    button{
+    background:orange;
+    color:white;
+    border:none;
+    padding:12px;
+    border-radius:5px;
+    cursor:pointer;
+    }
+    
+    /* FOOTER */
+    
+    footer{
+    background:orange;
+    color:white;
+    text-align:center;
+    padding:20px;
+    }
+
+    .contact-page{
+        padding:60px;
+        text-align:center;
+        }
+        
+        .contact-form{
+        max-width:500px;
+        margin:auto;
+        display:flex;
+        flex-direction:column;
+        gap:15px;
+        }
+        
+        .contact-form input,
+        .contact-form textarea{
+        padding:12px;
+        border:1px solid #ddd;
+        border-radius:5px;
+        font-size:15px;
+        }
+        
+        .contact-form button{
+        background:orange;
+        color:white;
+        border:none;
+        padding:12px;
+        border-radius:5px;
+        cursor:pointer;
+        }
+        
+        .contact-form button:hover{
+        background:darkorange;
+        }
+        
+        .form-status{
+        margin-top:15px;
+        font-weight:bold;
+        }

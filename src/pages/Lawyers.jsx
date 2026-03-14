@@ -1,24 +1,37 @@
+import LawyerCard from "../components/LawyerCard"
+
 function Lawyers(){
 
-    return(
-    
-    <div>
-    
-    <h1>Our Lawyers</h1>
-    
-    <h3>Rehema Kassim</h3>
-    <p>Senior Partner and head of strategy</p>
-    
-    <h3>Beatrice Nzula</h3>
-    <p>Managing Partner</p>
-    
-    <h3>Macharia Kimeri</h3>
-    <p>Partner</p>
-    
-    </div>
-    
-    )
-    
-    }
-    
-    export default Lawyers
+return(
+
+<div className="lawyers-page">
+
+<h1>Our Attorneys</h1>
+
+<div className="lawyer-grid">
+
+<LawyerCard
+name="Rehema Kassim"
+role="Head of strategy and Senior partner"
+
+/>
+
+<LawyerCard
+name="Beatrice Nzula"
+role="Managing Partner"
+/>
+
+<LawyerCard
+name="Macharia Kimeri"
+role="Partner"
+/>
+
+</div>
+
+</div>
+
+)
+
+}
+
+export default Lawyers

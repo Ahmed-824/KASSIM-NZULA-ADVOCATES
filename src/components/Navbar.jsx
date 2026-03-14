@@ -4,16 +4,18 @@ function Navbar(){
 
 return(
 
-<nav>
+<nav className="navbar">
 
-<h2>Justice & Partners</h2>
+<div className="logo">
+Kassim & Nzula Advocates
+</div>
 
-<ul>
+<ul className="nav-links">
 
 <li><Link to="/">Home</Link></li>
 <li><Link to="/about">About</Link></li>
-<li><Link to="/services">Services</Link></li>
-<li><Link to="/lawyers">Lawyers</Link></li>
+<li><Link to="/services">Practice Areas</Link></li>
+<li><Link to="/lawyers">Attorneys</Link></li>
 <li><Link to="/contact">Contact</Link></li>
 
 </ul>
